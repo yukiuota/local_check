@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>トップページ</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <h1>サンプルサイト</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">ホーム</a></li>
+                <li><a href="about.html">概要</a></li>
+                <li><a href="contact.html">お問い合わせ</a></li>
+                <!-- 404エラー: 存在しないページへのリンク -->
+                <li><a href="missing.html">存在しないページ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2>ようこそ</h2>
+        <p>このサイトはリンクチェックツールのテスト用です。</p>
+
+        <!-- 正常な画像 -->
+        <img src="images/logo.png" alt="ロゴ">
+
+        <!-- 404エラー: 存在しない画像 -->
+        <img src="images/missing.jpg" alt="存在しない画像">
+
+        <!-- 外部リンク（チェック対象外） -->
+        <a href="https://www.example.com">外部サイト</a>
+
+        <!-- アンカーリンク（チェック対象外） -->
+        <a href="#section1">セクション1へ</a>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Sample Site</p>
+    </footer>
+
+    <!-- 404エラー: 存在しないJavaScript -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
